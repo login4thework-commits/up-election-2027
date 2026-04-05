@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UP ELECTION 2027</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy-block">
+          <p class="eyebrow">Google Drive Assessment Console</p>
+          <h1>UP ELECTION 2027</h1>
+          <p class="hero-copy">
+            Review Form 20 coverage and preliminary report availability by
+            assembly seat across 2022, 2024, and report references.
+          </p>
+          <div class="hero-tags">
+            <span class="hero-tag">Assembly Tracking</span>
+            <span class="hero-tag">Form 20 Coverage</span>
+            <span class="hero-tag">Report Access</span>
+          </div>
+        </div>
+        <div class="hero-visuals">
+          <div class="hero-stats" id="hero-stats"></div>
+          <section class="map-card" aria-label="Map of Uttar Pradesh">
+            <div class="map-copy">
+              <p class="section-kicker">State Focus</p>
+              <h2>Uttar Pradesh Map</h2>
+              <p class="detail-note">
+                Quick visual anchor for the assembly coverage dashboard.
+              </p>
+            </div>
+            <div class="up-map-wrap">
+              <svg class="up-map" viewBox="0 0 640 240" role="img" aria-label="Stylized map of Uttar Pradesh">
+                <defs>
+                  <linearGradient id="upMapFill" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffd36e" />
+                    <stop offset="48%" stop-color="#ff8f5c" />
+                    <stop offset="100%" stop-color="#df4d57" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M25 118 L50 104 L74 106 L96 94 L132 96 L153 87 L186 92 L217 80 L246 84 L278 71 L310 81 L340 69 L365 76 L394 71 L427 82 L456 79 L492 92 L522 89 L549 101 L582 110 L615 126 L602 142 L576 146 L548 160 L516 156 L489 169 L455 164 L421 174 L388 171 L352 180 L319 173 L287 181 L254 171 L225 179 L193 170 L161 175 L132 166 L108 170 L83 159 L56 160 L34 144 Z"
+                  fill="url(#upMapFill)"
+                  stroke="#fff6de"
+                  stroke-width="6"
+                  stroke-linejoin="round"
+                />
+                <circle cx="132" cy="136" r="7" fill="#0f3b57" />
+                <circle cx="226" cy="118" r="7" fill="#0f3b57" />
+                <circle cx="324" cy="126" r="7" fill="#0f3b57" />
+                <circle cx="430" cy="122" r="7" fill="#0f3b57" />
+                <circle cx="530" cy="129" r="7" fill="#0f3b57" />
+              </svg>
+            </div>
+          </section>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="tabs-card">
+          <div class="tab-list" role="tablist" aria-label="Election reports tabs">
+            <button class="tab-button active" data-tab="2022" role="tab" aria-selected="true">
+              Form 20 Analysis 2022
+            </button>
+            <button class="tab-button" data-tab="2024" role="tab" aria-selected="false">
+              Form 20 Analysis 2024
+            </button>
+            <button class="tab-button" data-tab="report" role="tab" aria-selected="false">
+              Priliminary Reports
+            </button>
+          </div>
+
+          <div class="tab-panel active" data-panel="2022" role="tabpanel">
+            <div class="panel-controls">
+              <label for="assembly-select-2022">Select Assembly</label>
+              <select id="assembly-select-2022" class="assembly-select"></select>
+            </div>
+            <div id="panel-content-2022" class="panel-content"></div>
+          </div>
+
+          <div class="tab-panel" data-panel="2024" role="tabpanel" hidden>
+            <div class="panel-controls">
+              <label for="assembly-select-2024">Select Assembly</label>
+              <select id="assembly-select-2024" class="assembly-select"></select>
+            </div>
+            <div id="panel-content-2024" class="panel-content"></div>
+          </div>
+
+          <div class="tab-panel" data-panel="report" role="tabpanel" hidden>
+            <div class="panel-controls">
+              <label for="assembly-select-report">Select Assembly</label>
+              <select id="assembly-select-report" class="assembly-select"></select>
+            </div>
+            <div id="panel-content-report" class="panel-content"></div>
+          </div>
+        </section>
+
+        <section class="overview-card">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Coverage Overview</p>
+              <h2>Assembly Dataset Snapshot</h2>
+            </div>
+            <p class="section-note">
+              Availability is based on the file references provided for each
+              assembly.
+            </p>
+          </div>
+          <div class="overview-filters">
+            <div class="filter-field">
+              <label for="coverage-search">Search Assembly</label>
+              <input id="coverage-search" type="text" placeholder="Type AC no. or assembly name" />
+            </div>
+            <div class="filter-field">
+              <label for="coverage-filter-2022">2022 Form 20</label>
+              <select id="coverage-filter-2022">
+                <option value="all">All</option>
+                <option value="available">Available only</option>
+                <option value="missing">Missing only</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="coverage-filter-2024">2024 Form 20</label>
+              <select id="coverage-filter-2024">
+                <option value="all">All</option>
+                <option value="available">Available only</option>
+                <option value="missing">Missing only</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="coverage-filter-report">Priliminary Reports</label>
+              <select id="coverage-filter-report">
+                <option value="all">All</option>
+                <option value="available">Available only</option>
+                <option value="missing">Missing only</option>
+              </select>
+            </div>
+          </div>
+          <div id="coverage-grid" class="coverage-grid"></div>
+          <p id="coverage-results-count" class="results-count"></p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>AC No.</th>
+                  <th>Assembly</th>
+                  <th>2022 Form 20</th>
+                  <th>2024 Form 20</th>
+                  <th>Report</th>
+                </tr>
+              </thead>
+              <tbody id="dataset-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
